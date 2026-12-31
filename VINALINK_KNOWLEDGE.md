@@ -46,3 +46,11 @@
 ## 5. Kịch Bản Kết Nối & Vận Hành Nội Dung Thực Chiến
 - **Kịch bản điện thoại & ABC (3 bên):** Hỏi thăm công việc/dự án trước → mở nhu cầu → đề cao ngắn gọn như MC giới thiệu ca sĩ → kết nối người chia sẻ (tổng thời gian chia sẻ giải pháp + câu chuyện dùng sản phẩm ≤ 15 phút).
 - **Kế hoạch 14 ngày nội dung Facebook (4–3–2–1):** 40% kiến thức sức khỏe (Thanh–Điều–Bổ–Phòng), 30% trải nghiệm thật 38 món hàng Việt (review 80/20), 20% vận hành tinh gọn không ôm kho, 10% tuyển cộng sự Nhóm Ưu Tú; tránh từ cấm y tế & không chèn link trực tiếp trong thân bài.
+
+## 6. Kinh Nghiệm Tư Vấn Sức Khỏe Thực Tế (Thảo Luy ↔ Ánh Loan, 29/12/2026)
+- **Case kiểm soát cân nặng 21 ngày:** Khách trước đó ăn HBL + tập thể dục + nhịn ăn 16/8 chỉ giảm 4 cm vòng bụng (91 → 87 cm) rồi chững lại; khi chuyển sang giai đoạn đầu 21 ngày của Vinalink đã **giảm 4 kg** và **giảm 10 cm vòng bụng** (87 → 77 cm).
+- **Lộ trình 3 chặng (tương ứng gói Đồng – Bạc – Vàng):** `21 ngày` (giai đoạn đầu) → `49 ngày` → `100 ngày` (~3 tháng, Gói Vàng: đào thải độc tố & tái tạo tế bào).
+- **Sau 21 ngày ăn lại bình thường bị nhích cân nhẹ & cảm giác đi đại tiện chưa hết:** Không cần nhịn ăn suốt 100 ngày; chuyển sang **tập trung đào thải độc tố** trong 3 tháng với bộ **Viên đại tràng (viên ruột) + Genecel + Green Quantum**. Hũ viên dùng **2 viên/ngày** (có điều kiện **4 viên/ngày**; ~15 ngày/hộp), dùng đều **đủ 3 tháng**.
+- **Duy trì giữ dáng & săn chắc cơ:** Ăn thô bình thường cùng gia đình + uống **1 gói Vhealth + 2 gói đạm/ngày** (hôm quên/bận tối thiểu **1 gói đạm**) → giúp săn chắc cơ thấy rõ.
+- **Khách bị tiêu chảy / rối loạn tiêu hóa:** Ưu tiên bù nước ấm / Oresol, ăn mềm ấm dễ tiêu (cháo trắng, chuối chín, cà rốt/khoai tây luộc mềm), kiêng đồ sống lạnh/dầu mỡ/cay/cà phê/thanh lọc mạnh; khuyến cáo thăm khám y tế nếu kéo dài >2 ngày, sốt cao hoặc mất nước.
+

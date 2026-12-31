@@ -49,6 +49,7 @@
         <a href="#san-pham" class="header-link">4 Nhóm SP</a>
         <a href="#co-che" class="header-link">Cơ chế Gói Vàng</a>
         <a href="#tinh-hoa-hong" class="header-link">Tính hoa hồng</a>
+        <a href="#faq" class="header-link">FAQ Tư vấn</a>
       </nav>
 
       <div class="header-actions">
@@ -986,76 +987,229 @@
     </section>
 
     <!-- ====================================================================
-         11. CÂU HỎI THƯỜNG GẶP (FAQ ACCORDION)
+         11. CẨM NANG FAQ TƯ VẤN KHÁCH HÀNG (TÌM KIẾM + COPY TIN NHẮN ZALO)
          ==================================================================== -->
     <section class="section section--soft" id="faq">
       <div class="container container--narrow">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Giải đáp minh bạch trước khi bắt đầu</span>
-          <h2 class="section-title">Câu Hỏi Thường Gặp Về Vinalink</h2>
+          <span class="eyebrow">Cẩm nang hỏi đáp &amp; Tư vấn nhanh cho khách</span>
+          <h2 class="section-title">Câu Hỏi Thường Gặp &amp; Hướng Dẫn Tư Vấn Thực Tế</h2>
+          <p class="section-sub">
+            Tra cứu nhanh cách ăn uống, lộ trình <strong>21 – 49 – 100 ngày</strong>, chăm sóc tiêu hóa và pháp lý Vinalink. Bấm nút <strong>“Copy tin nhắn gửi Zalo”</strong> ở mỗi mục để chép sẵn mẫu trả lời gửi ngay cho khách hàng.
+          </p>
         </div>
 
-        <div class="faq-list" data-reveal>
-          <div class="faq-item is-open">
+        <!-- Thanh tìm kiếm & lọc nhóm FAQ -->
+        <div class="faq-toolbar" data-reveal>
+          <div class="faq-search">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="search" id="faqSearchInput" placeholder="Tìm nhanh: giảm cân, đại tràng, đạm, tiêu chảy, KHTT..." aria-label="Tìm nhanh câu hỏi FAQ" />
+          </div>
+          <div class="faq-filters" role="tablist" aria-label="Lọc nhóm câu hỏi">
+            <button type="button" class="faq-filter-btn is-active" data-faq-filter="all">Tất cả (10)</button>
+            <button type="button" class="faq-filter-btn" data-faq-filter="tu-van">Tư vấn Sức khỏe (4)</button>
+            <button type="button" class="faq-filter-btn" data-faq-filter="kinh-doanh">Pháp lý &amp; KHTT (6)</button>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList" data-reveal>
+          <!-- NHÓM TƯ VẤN SỨC KHỎE & SẢN PHẨM -->
+          <div class="faq-item is-open" data-faq-cat="tu-van" data-faq-keywords="giam can mo bung an gi uong gi 21 ngay 49 ngay 100 ngay dong bac vang">
             <button type="button" class="faq-q" aria-expanded="true">
-              <span>1. Vinalink Group có hợp pháp và minh bạch tại Việt Nam không?</span>
+              <span><em class="faq-tag faq-tag--health">Tư vấn sức khỏe</em> 1. Khách muốn giảm cân, giảm mỡ bụng thì ăn gì, uống gì theo lộ trình 21 – 49 – 100 ngày?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p><strong>Lộ trình kiểm soát cân nặng &amp; tái tạo tế bào gồm 3 chặng chuẩn</strong> (tương ứng 3 gói <strong>Đồng – Bạc – Vàng</strong>):</p>
+              <ul class="faq-bullets">
+                <li><strong>Chặng 1 — 21 ngày đầu (Khởi động &amp; giảm mỡ):</strong> Ăn theo chương trình dinh dưỡng kiểm soát để cơ thể làm quen và đốt mỡ nền. <em>(Trải nghiệm thực tế: có khách trước đó ăn kiêng 16/8 &amp; tập thể dục vòng bụng chỉ xuống 4 cm từ 91→87 cm rồi đứng yên, nhưng qua 21 ngày lộ trình mới đã <strong>giảm thêm 4 kg và 10 cm vòng bụng</strong> từ 87→77 cm).</em></li>
+                <li><strong>Chặng 2 — 49 ngày &amp; Chặng 3 — 100 ngày (~3 tháng, Gói Vàng):</strong> <strong>Không cần nhịn ăn nữa!</strong> Chuyển sang ăn thô bình thường cùng gia đình, kết hợp đào thải độc tố sâu, bổ sung dinh dưỡng/đạm để giữ dáng bền vững và tái tạo tế bào.</li>
+                <li><strong>Gợi ý ăn uống duy trì hằng ngày:</strong> Ăn thô cân bằng cùng gia đình + uống bổ sung <strong>1 gói Vhealth</strong> &amp; <strong>2 gói đạm/ngày</strong> (hôm nào bận/quên tối thiểu 1 gói đạm) giúp săn chắc cơ thấy rõ, không bị nhão người sau giảm cân.</li>
+              </ul>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">Lưu ý: Thực phẩm bổ sung không phải là thuốc; hiệu quả tùy cơ địa &amp; kỷ luật ăn uống.</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Chào bạn, mình gửi lộ trình kiểm soát cân nặng &amp; giảm mỡ bụng bên mình theo 3 chặng chuẩn (21 – 49 – 100 ngày) nha:&#10;&#10;1️⃣ Giai đoạn đầu (21 ngày): Ăn theo chế độ dinh dưỡng kiểm soát giúp giảm mỡ nền rõ rệt (người nhà mình trước ăn 16/8 bị chững cân, qua 21 ngày đã giảm 4kg và 10cm vòng bụng từ 87 xuống 77cm).&#10;2️⃣ Giai đoạn tiếp theo (49 ngày → 100 ngày / 3 tháng): KHÔNG cần nhịn ăn nữa, chuyển sang ăn thô bình thường cùng gia đình kết hợp đào thải độc tố và tái tạo tế bào để giữ cân bền.&#10;3️⃣ Duy trì săn chắc cơ mỗi ngày: 1 gói Vhealth + 2 gói đạm/ngày (hôm nào bận tối thiểu 1 gói đạm) + ăn cơm gia đình bình thường.&#10;&#10;Bạn đang muốn giảm khoảng mấy kg hoặc tập trung vùng bụng để mình lên bộ phù hợp nhất cho bạn nha? 🌿">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="tu-van" data-faq-keywords="sau 21 ngay tang can nhich can di dai tien chua het dao thai doc to vien dai trang vien ruot genecel green quantum 3 thang">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span><em class="faq-tag faq-tag--health">Tư vấn sức khỏe</em> 2. Sau 21 ngày ăn lại bình thường bị nhích cân nhẹ &amp; cảm giác đi đại tiện chưa đào thải hết thì dùng gì?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Đây là tín hiệu bình thường khi mới hoàn thành chặng khởi động 21 ngày — lúc này <strong>không cần nhịn ăn suốt 100 ngày</strong> mà cần chuyển trọng tâm sang <strong>đào thải độc tố &amp; làm sạch đường ruột đủ 3 tháng</strong>:</p>
+              <ul class="faq-bullets">
+                <li><strong>Bộ sản phẩm hỗ trợ đào thải sâu:</strong> <strong>Viên đại tràng (Viên ruột)</strong> + <strong>Genecel (Genecel Max)</strong> + <strong>Green Quantum</strong>.</li>
+                <li><strong>Cách dùng hũ viên:</strong> Mỗi ngày dùng <strong>2 viên</strong> (nếu có điều kiện tăng cường <strong>4 viên/ngày</strong>; 1 hộp dùng khoảng 15 ngày). Kiên trì <strong>đủ liệu trình 3 tháng</strong> để làm sạch đại tràng và tái tạo tế bào trọn vẹn.</li>
+                <li><strong>Dinh dưỡng đi kèm:</strong> Dùng thêm Vhealth và Đạm tùy ý trong ngày nếu cảm thấy bữa ăn thô thiếu chất, kết hợp uống đủ nước ấm mỗi sáng.</li>
+              </ul>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">Kinh nghiệm tư vấn thực tế từ đội ngũ Vinalink (29/12/2026).</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Chào bạn, sau 21 ngày giảm cân khi ăn lại bình thường có thể nhích nhẹ 1 chút và thấy đường ruột chưa đào thải hết là bình thường nha — mình KHÔNG cần nhịn ăn suốt 100 ngày đâu!&#10;&#10;Giai đoạn này mình chuyển sang tập trung ĐÀO THẢI ĐỘC TỐ &amp; kiểm soát cân nặng trong 3 tháng với bộ hỗ trợ:&#10;✅ Viên đại tràng (hũ viên: mỗi ngày 2 viên, có điều kiện dùng 4 viên/ngày — 1 hộp dùng khoảng 15 ngày)&#10;✅ Genecel (Genecel Max)&#10;✅ Green Quantum&#10;&#10;Còn ăn uống thì cứ ăn thô bình thường cùng gia đình, bổ sung thêm Vhealth &amp; Đạm trong ngày nếu thấy thiếu chất nhé. Kiên trì đủ 3 tháng người nhẹ hẳn và giữ cân rất êm! 🌿">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="tu-van" data-faq-keywords="uong dam vhealth san chac co giu dang an tho binh thuong gia dinh">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span><em class="faq-tag faq-tag--health">Tư vấn sức khỏe</em> 3. Muốn giữ dáng, săn chắc cơ mà vẫn ăn cơm gia đình bình thường thì uống Vhealth &amp; Đạm thế nào?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Để cơ thể khỏe gọn, không bị mất cơ hay mệt mỏi khi kiểm soát cân nặng, bạn có thể duy trì thói quen dinh dưỡng cực kỳ nhẹ nhàng:</p>
+              <ul class="faq-bullets">
+                <li><strong>Công thức duy trì hằng ngày:</strong> <strong>1 gói Vhealth + 2 gói đạm mỗi ngày</strong>, kết hợp ăn thô (cơm, rau, thức ăn) bình thường cùng gia đình.</li>
+                <li><strong>Những ngày bận rộn/quên:</strong> Duy trì tối thiểu <strong>1 gói đạm/ngày</strong>.</li>
+                <li><strong>Lợi ích rõ rệt:</strong> Bổ sung đạm đều đặn mỗi ngày (ít hay nhiều) giúp <strong>săn chắc cơ thấy rõ</strong>, giảm cảm giác thèm ăn vặt và bổ sung vi chất còn thiếu từ bữa ăn thô.</li>
+              </ul>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">Phù hợp cho người sau giảm cân, dân văn phòng &amp; người tập thể thao.</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Để giữ dáng đẹp và săn chắc cơ mà vẫn ăn cơm cùng gia đình thoải mái, bạn duy trì lịch nhẹ nhàng này mỗi ngày nha:&#10;&#10;🥤 1 gói Vhealth + 2 gói Đạm mỗi ngày (hôm nào bận quá hoặc quên thì cố gắng tối thiểu 1 gói Đạm).&#10;🍚 Bữa chính vẫn ăn thô bình thường cùng cả nhà (ưu tiên rau xanh, ăn chậm nhai kỹ).&#10;&#10;Uống đạm đều mỗi ngày ít nhiều đều giúp cơ thể săn chắc cơ thấy rõ và đỡ thèm ăn vặt lắm luôn! Bạn cần mình gửi ảnh chi tiết Vhealth và Đạm xem trước không? 🌿">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="tu-van" data-faq-keywords="tieu chay dau bung di ngoai roi loan tieu hoa an gi uong gi bu nuoc oresol chao trang">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span><em class="faq-tag faq-tag--health">Tư vấn sức khỏe</em> 4. Khách đang bị tiêu chảy / rối loạn tiêu hóa nên ăn gì, uống gì và lưu ý gì?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Khi khách đang bị tiêu chảy, ưu tiên số 1 luôn là <strong>bù nước – điện giải và làm dịu niêm mạc ruột</strong> trước, không vội dùng sản phẩm thanh lọc mạnh:</p>
+              <ul class="faq-bullets">
+                <li><strong>Nên uống:</strong> Bù nước ấm chia từng ngụm nhỏ, dung dịch điện giải <strong>Oresol</strong> pha đúng hướng dẫn hoặc nước cháo muối loãng, trà gừng ấm nhẹ.</li>
+                <li><strong>Nên ăn (mềm, ấm, dễ tiêu):</strong> Cháo trắng nấu nhừ, cơm mềm, chuối chín, cà rốt/khoai tây luộc mềm, táo hấp, chia nhiều bữa nhỏ trong ngày.</li>
+                <li><strong>Cần tránh tạm thời:</strong> Đồ sống lạnh, đồ nhiều dầu mỡ chiên rán, món cay nóng, sữa tươi nhiều béo, cà phê, nước ngọt có ga và chất xơ thô cứng.</li>
+                <li><strong>Chăm sóc phục hồi:</strong> Khi bụng đã êm dần mới bổ sung dinh dưỡng nhẹ dễ hấp thụ (như Vhealth pha ấm loãng) và hỗ trợ cân bằng đường ruột. <strong>Lưu ý an toàn:</strong> Nếu tiêu chảy kéo dài trên 2 ngày, đi nhiều lần gây mệt lả, sốt cao hoặc có dấu hiệu bất thường cần đến cơ sở y tế thăm khám ngay.</li>
+              </ul>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">Thực phẩm bảo vệ sức khỏe không phải là thuốc và không thay thế thuốc chữa bệnh.</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Chào bạn, đang bị tiêu chảy thì ưu tiên hàng đầu là bù nước và ăn dịu nhẹ để ruột nghỉ ngơi nha:&#10;&#10;💧 Uống gì: Uống nước ấm từng ngụm nhỏ, pha Oresol bù điện giải đúng tỷ lệ, hoặc nước cháo loãng/trà gừng ấm nhẹ.&#10;🥣 Ăn gì: Ăn đồ mềm ấm, chia bữa nhỏ như cháo trắng nấu nhừ, chuối chín, cà rốt/khoai tây luộc mềm, táo hấp.&#10;🚫 Tạm kiêng: Đồ sống lạnh, chiên rán nhiều dầu mỡ, cay nóng, cà phê, nước ngọt có ga và tạm ngưng các món thanh lọc mạnh.&#10;&#10;Khi bụng êm hẳn rồi mình mới bắt đầu bổ sung lại dinh dưỡng nhẹ cho hồi sức nha. Lưu ý: nếu đi nhiều lần gây mất nước, sốt hoặc kéo dài hơn 2 ngày thì bạn nên đi khám bác sĩ ngay để yên tâm nhé! 🌿">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- NHÓM PHÁP LÝ, KHTT & KINH DOANH -->
+          <div class="faq-item" data-faq-cat="kinh-doanh" data-faq-keywords="phap ly bo cong thuong minh bach hop phap vinalink group">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span><em class="faq-tag faq-tag--biz">Pháp lý &amp; KHTT</em> 5. Vinalink Group có hợp pháp và minh bạch tại Việt Nam không?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-a">
               <p>Có. Công ty Cổ phần Tập đoàn Liên Kết Việt Nam (Vinalink Group) thành lập từ năm 2006, trụ sở tại Cầu Giấy, Hà Nội. Kế hoạch trả thưởng và danh mục sản phẩm đều được đăng ký, kiểm duyệt theo đúng quy định pháp luật của Bộ Công Thương — Ủy ban Cạnh tranh Quốc gia, cam kết duy trì tỷ lệ doanh thu từ người tiêu dùng thực và không vượt trần hoa hồng 40% theo luật.</p>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">Thành lập từ 2006 • Trụ sở Cầu Giấy, Hà Nội.</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Chào bạn, Công ty CP Tập đoàn Liên Kết Việt Nam (Vinalink Group) thành lập từ năm 2006 (hơn 20 năm tại Việt Nam), trụ sở tại Cầu Giấy, Hà Nội. Toàn bộ danh mục sản phẩm &amp; Kế hoạch trả thưởng đều đăng ký minh bạch theo quy định của Bộ Công Thương – Ủy ban Cạnh tranh Quốc gia, mua hàng có hóa đơn trực tiếp từ kho hãng nên bạn hoàn toàn yên tâm nhé! 🌿">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <div class="faq-item">
+          <div class="faq-item" data-faq-cat="kinh-doanh" data-faq-keywords="mo ma khtt khach hang than thiet mien phi gia goc vnl.com.vn">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>2. Mở mã Khách hàng thân thiết (KHTT) có mất phí hay bắt buộc mua hàng mỗi tháng không?</span>
+              <span><em class="faq-tag faq-tag--biz">Pháp lý &amp; KHTT</em> 6. Mở mã Khách hàng thân thiết (KHTT) có mất phí hay bắt buộc mua hàng mỗi tháng không?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-a">
               <p>Hoàn toàn <strong>miễn phí</strong> và <strong>không ràng buộc doanh số</strong>. Bạn có thể tự đăng nhập website chính hãng <code>vnl.com.vn</code>, cần món gì đặt món đó, thanh toán trực tiếp công ty và nhận hàng kèm hóa đơn đầy đủ.</p>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">Đặt trực tiếp tại vnl.com.vn • Giao tận nhà có hóa đơn.</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Mở mã Khách hàng thân thiết (KHTT) hoàn toàn MIỄN PHÍ và KHÔNG bắt buộc mua hàng mỗi tháng bạn nha! Có mã rồi bạn tự đăng nhập thẳng web chính hãng vnl.com.vn, nhà cần món gì đặt món đó giá gốc tại kho, công ty xuất hóa đơn và giao tận nhà luôn. Bạn muốn mình hướng dẫn tạo mã trong 2 phút không? 🌿">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <div class="faq-item">
+          <div class="faq-item" data-faq-cat="kinh-doanh" data-faq-keywords="om hang ton kho ship le kinh doanh van hanh tinh gon">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>3. Làm kinh doanh cùng Vinalink có phải ôm hàng tồn kho và tự đóng gói ship lẻ không?</span>
+              <span><em class="faq-tag faq-tag--biz">Pháp lý &amp; KHTT</em> 7. Làm kinh doanh cùng Vinalink có phải ôm hàng tồn kho và tự đóng gói ship lẻ không?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-a">
               <p>Không. Mô hình vận hành tinh gọn cho phép khách hàng/đối tác tự đặt đơn trực tiếp từ kho của tập đoàn. Tập đoàn lo toàn bộ khâu sản xuất, kiểm định, kho vận, xuất hóa đơn và giao hàng — bạn chỉ tập trung chia sẻ giá trị và chăm sóc khách hàng.</p>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">Không ôm kho • Không tự đóng gói ship lẻ.</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Làm cùng Vinalink KHÔNG phải ôm hàng tồn kho hay ngồi đóng gói ship từng đơn đâu bạn nhé! Khách có mã tự đặt thẳng trên vnl.com.vn, tập đoàn lo hết từ kho vận, xuất hóa đơn tới giao tận nhà — mình chỉ tập trung trải nghiệm thật, chia sẻ và chăm sóc khách thôi! 🌿">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <div class="faq-item">
+          <div class="faq-item" data-faq-cat="kinh-doanh" data-faq-keywords="doanh so nang dong hang thang npp 300 cv 500 cv manager">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>4. Quy định doanh số năng động hằng tháng của Nhà phân phối là gì?</span>
+              <span><em class="faq-tag faq-tag--biz">Pháp lý &amp; KHTT</em> 8. Quy định doanh số năng động hằng tháng của Nhà phân phối là gì?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-a">
               <p>Chỉ áp dụng cho Nhà phân phối (NPP) muốn nhận hoa hồng và tích lũy doanh số nhóm trong tháng (tính từ ngày 01 đến ngày 15 hằng tháng, bao gồm cả đơn của các KHTT do bạn giới thiệu): <strong>300 CV</strong> (chưa danh hiệu), <strong>500 CV</strong> (Manager – Director), <strong>800 CV</strong> (Ruby – Emerald) và từ 1.000 – 5.000 CV với cấp Diamond trở lên.</p>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">1 CV = 1.000 VNĐ • Tính gộp cả đơn KHTT do bạn giới thiệu.</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Mức năng động hằng tháng chỉ áp dụng cho Nhà phân phối nhận hoa hồng (từ ngày 01–15 mỗi tháng, được tính gộp cả đơn của các Khách hàng thân thiết bạn giới thiệu):&#10;▪️ Chưa danh hiệu: 300 CV&#10;▪️ Manager – Director: 500 CV&#10;▪️ Ruby – Emerald: 800 CV&#10;▪️ Từ Diamond trở lên: 1.000 – 5.000 CV&#10;(Quy đổi 1 CV = 1.000 VNĐ, rất nhẹ vì tính chung nhu cầu tiêu dùng cả nhà &amp; KHTT bạn nhé!)">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <div class="faq-item">
+          <div class="faq-item" data-faq-cat="kinh-doanh" data-faq-keywords="co phai thuoc chua benh thuc pham bao ve suc khoe">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>5. Các sản phẩm của Vinalink có phải là thuốc chữa bệnh không?</span>
+              <span><em class="faq-tag faq-tag--biz">Pháp lý &amp; KHTT</em> 9. Các sản phẩm của Vinalink có phải là thuốc chữa bệnh không?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-a">
               <p>Không. Các dòng thực phẩm bảo vệ sức khỏe của Vinalink hỗ trợ chăm sóc sức khỏe chủ động, bổ sung vi chất và tăng cường đề kháng hằng ngày — <strong>không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh</strong>.</p>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">Tư vấn trung thực, đúng bản chất sản phẩm.</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Các sản phẩm của Vinalink là dòng thực phẩm bảo vệ sức khỏe &amp; thảo dược chăm sóc chủ động hằng ngày (Thanh – Điều – Bổ – Phòng), KHÔNG phải là thuốc và không thay thế thuốc chữa bệnh nha bạn. Dùng đều giúp hỗ trợ tăng đề kháng và bồi bổ từ gốc rất lành tính! 🌿">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <div class="faq-item">
+          <div class="faq-item" data-faq-cat="kinh-doanh" data-faq-keywords="nguoi moi bat dau tu dau chia se 15 phut zoom slide goi vang">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>6. Người mới chưa có kinh nghiệm muốn tìm hiểu dự án nên bắt đầu từ đâu?</span>
+              <span><em class="faq-tag faq-tag--biz">Pháp lý &amp; KHTT</em> 10. Người mới chưa có kinh nghiệm muốn tìm hiểu dự án nên bắt đầu từ đâu?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-a">
               <p>Bạn chỉ cần để lại thông tin ở form trên trang để nhận tài liệu minh bạch (slide 5 phút + Kế hoạch trả thưởng) và tham gia một buổi trao đổi nhẹ nhàng 15 phút qua điện thoại hoặc Zoom cùng người hướng dẫn. Thấy phù hợp mới đồng hành, hoàn toàn thoải mái.</p>
+              <div class="faq-a__footer">
+                <span class="faq-note-mini">Hỗ trợ kết nối 3 bên (ABC) — không bao giờ làm một mình.</span>
+                <button type="button" class="btn-copy-zalo" data-copy-zalo="Nếu bạn mới tìm hiểu thì cứ bắt đầu cực kỳ thoải mái thôi nha: mình gửi trước bản slide tóm tắt 5 phút + Kế hoạch trả thưởng minh bạch để bạn đọc qua, rồi tối nào rảnh mình hẹn gọi/Zoom nhanh 15 phút cùng chị hướng dẫn của mình giải đáp kỹ từng điểm. Thấy hợp thì làm chung, không hợp vẫn vui vẻ nhé! 🌿">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy tin nhắn gửi Zalo</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
+
+        <p class="faq-empty" id="faqEmpty" hidden>Không tìm thấy câu hỏi phù hợp. Thử gõ từ khóa khác như <em>giảm cân, đại tràng, đạm, tiêu chảy, KHTT</em>.</p>
       </div>
     </section>
 

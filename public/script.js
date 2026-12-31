@@ -320,9 +320,9 @@ function initCommissionCalculator() {
   computeAndRender();
 }
 
-/* 8. FAQ Accordion */
+/* 8. FAQ Accordion + Tìm kiếm nhanh + Lọc nhóm + Copy tin nhắn gửi Zalo */
 function initFaqAccordion() {
-  const items = document.querySelectorAll(".faq-item");
+  const items = Array.from(document.querySelectorAll(".faq-item"));
   if (!items.length) return;
 
   items.forEach((item) => {
@@ -338,6 +338,96 @@ function initFaqAccordion() {
       if (willOpen) {
         item.classList.add("is-open");
         q.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+
+  // Lọc theo nhóm & Tìm kiếm tiếng Việt (không phân biệt dấu)
+  const filterBtns = document.querySelectorAll(".faq-filter-btn");
+  const searchInput = document.getElementById("faqSearchInput");
+  const emptyMsg = document.getElementById("faqEmpty");
+  let activeCat = "all";
+
+  const normalizeVi = (str) =>
+    (str || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/đ/g, "d")
+      .trim();
+
+  function applyFaqFilters() {
+    const q = normalizeVi(searchInput ? searchInput.value : "");
+    let visibleCount = 0;
+
+    items.forEach((item) => {
+      const cat = item.dataset.faqCat || "all";
+      const matchCat = activeCat === "all" || cat === activeCat;
+      const haystack = normalizeVi((item.dataset.faqKeywords || "") + " " + item.textContent);
+      const matchQuery = !q || haystack.includes(q);
+      const show = matchCat && matchQuery;
+      item.hidden = !show;
+      if (show) visibleCount += 1;
+    });
+
+    if (emptyMsg) {
+      emptyMsg.hidden = visibleCount > 0;
+    }
+  }
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeCat = btn.dataset.faqFilter || "all";
+      filterBtns.forEach((b) => b.classList.toggle("is-active", b === btn));
+      applyFaqFilters();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener("input", applyFaqFilters);
+  }
+
+  // Nút Copy tin nhắn gửi Zalo cho Loan tư vấn nhanh
+  const copyBtns = document.querySelectorAll("[data-copy-zalo]");
+  copyBtns.forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const text = btn.getAttribute("data-copy-zalo") || "";
+      if (!text) return;
+
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        } catch (_) {}
+      }
+
+      if (!copied) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          copied = document.execCommand("copy");
+        } catch (_) {}
+        document.body.removeChild(ta);
+      }
+
+      if (copied) {
+        const label = btn.querySelector("span");
+        const prevText = label ? label.textContent : "";
+        btn.classList.add("is-copied");
+        if (label) label.textContent = "Đã copy — Dán vào Zalo ngay!";
+        showToast("Đã copy mẫu tin nhắn tư vấn — bạn dán gửi khách qua Zalo ngay nhé!");
+        setTimeout(() => {
+          btn.classList.remove("is-copied");
+          if (label && prevText) label.textContent = prevText;
+        }, 2600);
+      } else {
+        showToast("Không tự copy được, vui lòng thử lại trên trình duyệt.");
       }
     });
   });
