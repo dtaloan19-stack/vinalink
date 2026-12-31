@@ -6,11 +6,9 @@
  */
 const SITE_CONFIG = {
   brandName: "VINALINK WELLNESS",
-  // Điền số điện thoại thật khi cần mở nút gọi/Zalo trực tiếp (VD: "0912.345.678" & "0912345678")
-  // Để trống "" sẽ tự dẫn mượt về Form đăng ký ngay trên trang
-  hotlineDisplay: "",
-  hotlineRaw: "",
-  zaloPhone: "",
+  hotlineDisplay: "0856.876.713",
+  hotlineRaw: "0856876713",
+  zaloPhone: "0856876713",
   // Dán URL Google Apps Script Web App để tự động đẩy dữ liệu Form về Google Sheets
   googleSheetWebhookUrl: "",
 };
